@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:39:15.611650Z",
+  "last_updated": "2026-11-29T16:36:58.565699Z",
   "events": {
     "SUNDAY": [
       {
@@ -420,6 +420,126 @@
         "event": "Cruz Azul x LeÃ³n",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd10.php"
+        ]
+      }
+    ],
+    "MONDAY": [
+      {
+        "time": "12:30",
+        "event": "Metaloglobus x Cetatea Suceava",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php"
+        ]
+      },
+      {
+        "time": "15:00",
+        "event": "Chindia TÃ¢rgoviÅte x CSM RÃ¢mnicu VÃ¢lcea",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php"
+        ]
+      },
+      {
+        "time": "16:00",
+        "event": "GÃ¶ztepe x Trabzonspor",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd11.php",
+          "https://sporrtsonline.top/channels/hd/hd10.php",
+          "https://sporrtsonline.top/channels/pt/sporttv1.php",
+          "https://sporrtsonline.top/channels/bra/br6.php"
+        ]
+      },
+      {
+        "time": "17:30",
+        "event": "Lecce x Atalanta",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd7.php",
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "BeÅiktaÅ x Galatasaray",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd11.php",
+          "https://sporrtsonline.top/channels/hd/hd9.php",
+          "https://sporrtsonline.top/channels/pt/sporttv3.php",
+          "https://sporrtsonline.top/channels/bra/br6.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "CSU Craiova x Dinamo BucureÅti",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Korona Kielce x Cracovia KrakÃ³w",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd3.php"
+        ]
+      },
+      {
+        "time": "19:30",
+        "event": "Real Oviedo x Celta de Vigo B",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd10.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Cagliari x Milan",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php",
+          "https://sporrtsonline.top/channels/hd/hd7.php",
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "20:00",
+        "event": "Espanyol x Getafe",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
+        ]
+      },
+      {
+        "time": "20:15",
+        "event": "Benfica x FamalicÃ£o",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd11.php",
+          "https://sporrtsonline.top/channels/pt/btv.php",
+          "https://sporrtsonline.top/channels/bra/br2.php"
+        ]
+      },
+      {
+        "time": "20:15",
+        "event": "Casa Pia x Sporting Braga",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv1.php"
+        ]
+      },
+      {
+        "time": "21:45",
+        "event": "Cricket: 2nd Test: New Zealand v India",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php"
+        ]
+      },
+      {
+        "time": "00:30",
+        "event": "NBA: Los Angeles Lakers @ Houston Rockets",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php"
+        ]
+      },
+      {
+        "time": "01:00",
+        "event": "NBA: Boston Celtics @ Dallas Mavericks",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv1.php"
         ]
       }
     ]
