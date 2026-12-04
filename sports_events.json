@@ -1,328 +1,473 @@
 {
-  "last_updated": "2026-12-03T17:38:32.287733Z",
+  "last_updated": "2026-12-04T12:04:32.050785Z",
   "events": {
-    "WEDNESDAY": [
+    "FRIDAY": [
       {
-        "time": "23:00",
-        "event": "Boca Juniors x Platense",
+        "time": "08:00",
+        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D2",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php",
-          "https://sporrtsonline.top/channels/pt/sporttv1.php"
-        ]
-      },
-      {
-        "time": "23:20",
-        "event": "Once Caldas x MedellÃ­n",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd10.php"
-        ]
-      },
-      {
-        "time": "00:00",
-        "event": "NBA: Denver Nuggets @ Philadelphai 76ers",
-        "streams": [
-          "https://sporrtsonline.top/channels/pt/sporttv2.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Santos x Botafogo",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br1.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Remo x Corinthians",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br2.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Palmeiras x Coritiba",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br3.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "GrÃªmio x Mirassol",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br4.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Flamengo x Chapecoense",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br5.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Cruzeiro x Internacional",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br6.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "Athletico-PR x SÃ£o Paulo",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd9.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "RB Bragantino x Fluminense",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd8.php"
-        ]
-      },
-      {
-        "time": "01:30",
-        "event": "AtlÃ©tico Nacional x Santa Fe",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd10.php"
-        ]
-      },
-      {
-        "time": "02:30",
-        "event": "Golf: DP World Tour - Australian Open D1",
-        "streams": [
-          "https://sporrtsonline.top/channels/pt/sporttv2.php"
-        ]
-      }
-    ],
-    "THURSDAY": [
-      {
-        "time": "09:00",
-        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D1",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd1.php",
           "https://sporrtsonline.top/channels/pt/sporttv3.php"
         ]
       },
       {
-        "time": "10:00",
-        "event": "Adelaide United x Bangkok Glass",
+        "time": "09:00",
+        "event": "Abu Dhabi F1 GP: Practice 1",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd3.php"
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/hd/hd5.php",
+          "https://sporrtsonline.top/channels/hd/hd8.php"
         ]
       },
       {
-        "time": "10:00",
-        "event": "Bitlis ÃzgÃ¼zelderespor x KasÄ±mpaÅa",
+        "time": "12:45",
+        "event": "Abu Dhabi F1 GP: Practice 2",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd4.php"
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/hd/hd5.php",
+          "https://sporrtsonline.top/channels/hd/hd8.php"
         ]
       },
       {
-        "time": "11:00",
-        "event": "GÃ³rnik ÅÄczna x WisÅa PÅock",
+        "time": "15:15",
+        "event": "Al-Ahli x Al Faisaly",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd9.php"
-        ]
-      },
-      {
-        "time": "12:30",
-        "event": "EyÃ¼pspor x 1984 MuÅspor",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd4.php"
-        ]
-      },
-      {
-        "time": "13:00",
-        "event": "Italy U17 x Belgium U17",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd5.php"
-        ]
-      },
-      {
-        "time": "15:00",
-        "event": "Brazil U17 x Morocco U17",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd5.php"
-        ]
-      },
-      {
-        "time": "15:00",
-        "event": "AnkaragÃ¼cÃ¼ x GenÃ§lerbirliÄi",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd4.php"
+          "https://sporrtsonline.top/channels/hd/hd9.php",
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
         ]
       },
       {
         "time": "16:00",
-        "event": "Spain U17 x Republic of Ireland U17",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd10.php"
-        ]
-      },
-      {
-        "time": "16:00",
-        "event": "Nieciecza x Jagiellonia BiaÅystok",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd9.php"
-        ]
-      },
-      {
-        "time": "16:00",
-        "event": "Power Slap: Power Slap 28 - Riyadh",
-        "streams": [
-          "https://sporrtsonline.top/channels/pt/sporttv4.php"
-        ]
-      },
-      {
-        "time": "17:30",
-        "event": "Al Hilal x Diriyah",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php",
-          "https://sporrtsonline.top/channels/pt/sporttv1.php"
-        ]
-      },
-      {
-        "time": "17:30",
-        "event": "GÃ¶ztepe x TalasgÃ¼cÃ¼ Belediyespor",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd4.php"
-        ]
-      },
-      {
-        "time": "18:00",
-        "event": "Real Ãvila x Getafe",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd6.php"
-        ]
-      },
-      {
-        "time": "18:00",
-        "event": "AtlÃ©tico Paso x Sevilla",
+        "event": "Durban City x Azam",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd8.php"
         ]
       },
       {
-        "time": "19:00",
-        "event": "Roda JC x RKAV Volendam",
+        "time": "17:00",
+        "event": "Galatasaray x Rizespor",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd5.php"
+          "https://sporrtsonline.top/channels/hd/hd4.php",
+          "https://sporrtsonline.top/channels/pt/sporttv1.php",
+          "https://sporrtsonline.top/channels/bra/br6.php"
         ]
       },
       {
-        "time": "19:30",
-        "event": "NeuchÃ¢tel Xamax x Servette",
+        "time": "17:30",
+        "event": "Al Nassr x Al Quadisiya",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd4.php"
-        ]
-      },
-      {
-        "time": "19:45",
-        "event": "Basketball: Real Madrid x Barcelona",
-        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd9.php",
           "https://sporrtsonline.top/channels/pt/sporttv2.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Tottenham Hotspur x Fulham",
+        "time": "17:30",
+        "event": "Arminia Bielefeld x Dynamo Dresden",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/hd/hd11.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
+        ]
+      },
+      {
+        "time": "17:30",
+        "event": "Energie Cottbus x OsnabrÃ¼ck",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd10.php"
+        ]
+      },
+      {
+        "time": "19:00",
+        "event": "MC Alger x Zamalek",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "19:30",
+        "event": "Bayern MÃ¼nchen x Paderborn",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd3.php",
           "https://sporrtsonline.top/channels/pt/eleven1.php",
+          "https://sporrtsonline.top/channels/bra/br1.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Toulouse x PSG",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php",
+          "https://sporrtsonline.top/channels/pt/sporttv3.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Bologna x Roma",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd7.php",
+          "https://sporrtsonline.top/channels/pt/sporttv2.php",
           "https://sporrtsonline.top/channels/bra/br2.php"
         ]
       },
       {
         "time": "20:00",
-        "event": "Juventus x Sassuolo",
+        "event": "Deportivo AlavÃ©s x Espanyol",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd2.php",
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven2.php"
+        ]
+      },
+      {
+        "time": "20:00",
+        "event": "Sheffield United x West Ham United",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/bra/br3.php"
+        ]
+      },
+      {
+        "time": "20:15",
+        "event": "Sporting CP x MarÃ­timo",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv1.php",
+          "https://sporrtsonline.top/channels/bra/br6.php",
+          "https://sporrtsonline.top/channels/bra/br6.php"
+        ]
+      },
+      {
+        "time": "02:30",
+        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D3",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "05:30",
+        "event": "Japan W x Brazil W",
+        "streams": [
+          "https://sporrtsonline.top/channels/bra/br1.php"
+        ]
+      }
+    ],
+    "SATURDAY": [
+      {
+        "time": "08:40",
+        "event": "Western Sydney Wanderers x Perth Glory",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php"
+        ]
+      },
+      {
+        "time": "09:00",
+        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D3",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv3.php"
+        ]
+      },
+      {
+        "time": "10:15",
+        "event": "Abu Dhabi F1 GP: Practice 3",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php",
+          "https://sporrtsonline.top/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "11:00",
+        "event": "Tondela x Penafiel",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv1.php"
+        ]
+      },
+      {
+        "time": "12:00",
+        "event": "NÃ¼rnberg x Bochum",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php",
+          "https://sporrtsonline.top/channels/pt/eleven2.php"
+        ]
+      },
+      {
+        "time": "12:30",
+        "event": "Chelsea x Liverpool",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
+        ]
+      },
+      {
+        "time": "12:30",
+        "event": "Bolton Wanderers x Blackburn Rovers",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "13:00",
+        "event": "Racing Santander x Deportivo La CoruÃ±a",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven3.php"
+        ]
+      },
+      {
+        "time": "13:00",
+        "event": "Orlando Pirates x RSB Berkane",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php"
+        ]
+      },
+      {
+        "time": "13:15",
+        "event": "Abu Dhabi F1 GP: Qualifying",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php",
+          "https://sporrtsonline.top/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "14:00",
+        "event": "Monza x Como",
+        "streams": [
           "https://sporrtsonline.top/channels/hd/hd7.php",
           "https://sporrtsonline.top/channels/pt/sporttv1.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Amorebieta x Osasuna",
+        "time": "14:30",
+        "event": "Bayer Leverkusen x Borussia M'gladbach",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd8.php"
+          "https://sporrtsonline.top/channels/hd/hd3.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Real JaÃ©n x Valencia",
+        "time": "14:30",
+        "event": "RB Leipzig x Mainz 05",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd6.php"
+          "https://sporrtsonline.top/channels/hd/hd4.php",
+          "https://sporrtsonline.top/channels/pt/eleven2.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "CD Coria x MÃ¡laga",
+        "time": "15:00",
+        "event": "Manchester United x Coventry City",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd9.php"
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Real Zaragoza x Burgos",
+        "time": "15:00",
+        "event": "Leeds United x Ipswich Town",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd11.php"
+        ]
+      },
+      {
+        "time": "15:00",
+        "event": "AFC Bournemouth x Hull City",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd10.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Ajax x Den Bosch",
+        "time": "15:00",
+        "event": "Aston Villa x Crystal Palace",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd9.php"
+        ]
+      },
+      {
+        "time": "15:15",
+        "event": "Rayo Vallecano x Levante",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php",
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven3.php"
+        ]
+      },
+      {
+        "time": "15:30",
+        "event": "Nacional x Benfica",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "16:00",
+        "event": "Club Africain x Young Africans",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php"
+        ]
+      },
+      {
+        "time": "16:00",
+        "event": "UFC Fight Night: Prelims",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd9.php"
+        ]
+      },
+      {
+        "time": "16:00",
+        "event": "Ä°stanbul BaÅakÅehir x FenerbahÃ§e",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "16:15",
+        "event": "Lille x Auxerre",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php",
+          "https://sporrtsonline.top/channels/pt/sporttv5.php"
+        ]
+      },
+      {
+        "time": "17:00",
+        "event": "Frosinone x Internazionale",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd7.php",
+          "https://sporrtsonline.top/channels/pt/sporttv3.php"
+        ]
+      },
+      {
+        "time": "17:30",
+        "event": "Nottingham Forest x Brighton & Hove Albion",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
+        ]
+      },
+      {
+        "time": "17:30",
+        "event": "Villarreal x Real Sociedad",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php",
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven3.php"
+        ]
+      },
+      {
+        "time": "17:30",
+        "event": "Eintracht Frankfurt x Werder Bremen",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd3.php",
           "https://sporrtsonline.top/channels/pt/eleven2.php"
         ]
       },
       {
-        "time": "21:00",
-        "event": "Deportivo San Pedro x Mixco",
+        "time": "17:30",
+        "event": "St. Mirren x Hearts",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php"
+          "https://sporrtsonline.top/channels/hd/hd11.php",
+          "https://sporrtsonline.top/channels/pt/sporttv4.php"
         ]
       },
       {
-        "time": "00:00",
-        "event": "NFL: Chiefs @ Rams",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "NBA: Washington Wizards @ Miami Heat",
+        "time": "18:00",
+        "event": "Santa Clara x Porto",
         "streams": [
           "https://sporrtsonline.top/channels/pt/sporttv1.php"
         ]
       },
       {
-        "time": "01:00",
-        "event": "UFC BJJ: BJJ 14 - Las Vegas",
+        "time": "18:00",
+        "event": "UFC Fight Night: Israel Adesanya v Sharabutdin Magomedov",
         "streams": [
+          "https://sporrtsonline.top/channels/hd/hd9.php"
+        ]
+      },
+      {
+        "time": "18:30",
+        "event": "MAS De FÃ¨s x Al Hilal SC",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd5.php"
+        ]
+      },
+      {
+        "time": "19:00",
+        "event": "AZ x PSV",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd10.php"
+        ]
+      },
+      {
+        "time": "19:30",
+        "event": "Hannover 96 x Hertha BSC",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd3.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Napoli x Lecce",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd7.php",
           "https://sporrtsonline.top/channels/pt/sporttv3.php"
         ]
       },
       {
-        "time": "01:00",
-        "event": "NBA: Cleveland Cavaliers @ Chicago Bulls",
+        "time": "19:45",
+        "event": "Lens x Le Havre",
         "streams": [
-          "https://sporrtsonline.top/channels/hd/hd2.php"
+          "https://sporrtsonline.top/channels/pt/sporttv5.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Monaco x Angers SCO",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd4.php"
+        ]
+      },
+      {
+        "time": "19:45",
+        "event": "Strasbourg x Lorient",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv4.php"
+        ]
+      },
+      {
+        "time": "20:00",
+        "event": "Brentford x Manchester City",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd1.php",
+          "https://sporrtsonline.top/channels/pt/eleven1.php"
+        ]
+      },
+      {
+        "time": "20:00",
+        "event": "Barcelona x Celta de Vigo",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd2.php",
+          "https://sporrtsonline.top/channels/hd/hd6.php",
+          "https://sporrtsonline.top/channels/pt/eleven2.php"
+        ]
+      },
+      {
+        "time": "20:30",
+        "event": "Sporting Braga x Arouca",
+        "streams": [
+          "https://sporrtsonline.top/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "23:30",
+        "event": "Jamaica W x Canada W",
+        "streams": [
+          "https://sporrtsonline.top/channels/hd/hd11.php"
         ]
       },
       {
         "time": "02:30",
-        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D2",
+        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D4",
         "streams": [
           "https://sporrtsonline.top/channels/pt/sporttv2.php"
         ]
       },
       {
         "time": "03:00",
-        "event": "Monterrey x Guadalajara",
+        "event": "Cruz Azul x Toluca",
         "streams": [
           "https://sporrtsonline.top/channels/hd/hd11.php"
         ]
