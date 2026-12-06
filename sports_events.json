@@ -1,51 +1,7 @@
 {
-  "last_updated": "2026-12-06T04:53:22.109865Z",
+  "last_updated": "2026-12-06T16:42:12.196034Z",
   "events": {
-    "SATURDAY": [
-      {
-        "time": "23:30",
-        "event": "Jamaica W x Canada W",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php"
-        ]
-      },
-      {
-        "time": "00:00",
-        "event": "Jamaica W x Canada W",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br2.php"
-        ]
-      },
-      {
-        "time": "01:00",
-        "event": "Boxing: David Benavidez v Michal Cieslak",
-        "streams": [
-          "https://sporrtsonline.top/channels/bra/br6.php"
-        ]
-      },
-      {
-        "time": "02:30",
-        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D4",
-        "streams": [
-          "https://sporrtsonline.top/channels/pt/sporttv2.php"
-        ]
-      },
-      {
-        "time": "03:00",
-        "event": "Cruz Azul x Toluca",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php"
-        ]
-      }
-    ],
     "SUNDAY": [
-      {
-        "time": "09:00",
-        "event": "Golf: DPW World Tour - Nedbank Golf Challenge - D4",
-        "streams": [
-          "https://sporrtsonline.top/channels/pt/sporttv3.php"
-        ]
-      },
       {
         "time": "11:00",
         "event": "Portimonense x Felgueiras 1932",
