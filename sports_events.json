@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-07T05:14:39.829037Z",
+  "last_updated": "2026-12-07T21:10:31.781605Z",
   "events": {
-    "SUNDAY": [
-      {
-        "time": "01:00",
-        "event": "Rosario Central x Boca Juniors",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd9.php",
-          "https://sporrtsonline.top/channels/pt/sporttv1.php",
-          "https://sporrtsonline.top/channels/bra/br2.php"
-        ]
-      },
-      {
-        "time": "02:07",
-        "event": "Guadalajara x Monterrey",
-        "streams": [
-          "https://sporrtsonline.top/channels/hd/hd11.php"
-        ]
-      }
-    ],
     "MONDAY": [
       {
         "time": "11:00",
