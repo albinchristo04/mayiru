@@ -1,29 +1,6 @@
 {
-  "last_updated": "2026-12-16T03:19:34.428475Z",
+  "last_updated": "2026-12-16T18:30:45.098066Z",
   "events": {
-    "TUESDAY": [
-      {
-        "time": "23:00",
-        "event": "Corinthians U17 x Athletico-PR U17",
-        "streams": [
-          "https://sportsonliinne.click/channels/bra/br1.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "AmÃ©rica de Cali x Once Caldas",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd8.php"
-        ]
-      },
-      {
-        "time": "01:00",
-        "event": "NBA: San Antonio Spurs @ Cleveland Cavaliers",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
-        ]
-      }
-    ],
     "WEDNESDAY": [
       {
         "time": "16:00",
