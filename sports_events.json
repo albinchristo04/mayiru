@@ -1,59 +1,7 @@
 {
-  "last_updated": "2026-12-17T14:44:52.460797Z",
+  "last_updated": "2026-12-17T20:08:45.891971Z",
   "events": {
-    "WEDNESDAY": [
-      {
-        "time": "00:00",
-        "event": "NBA: Washington Wizards @ Boston Celtics",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd5.php"
-        ]
-      },
-      {
-        "time": "00:00",
-        "event": "NBA: Phoenix Suns @ Detroit Pistons",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
-        ]
-      },
-      {
-        "time": "00:30",
-        "event": "AtlÃ©tico Bucaramanga x Santa Fe",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd8.php"
-        ]
-      },
-      {
-        "time": "02:30",
-        "event": "NBA: Los Angeles Lakers @ Minnesota Timberwolves",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd5.php",
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
-        ]
-      }
-    ],
     "THURSDAY": [
-      {
-        "time": "07:00",
-        "event": "Cricket: 1st Test Day 1: South Africa v England",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "16:00",
-        "event": "Al Hilal x Abha",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv2.php"
-        ]
-      },
-      {
-        "time": "17:45",
-        "event": "Excelsior '31 x NEC",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd4.php"
-        ]
-      },
       {
         "time": "19:00",
         "event": "UniÃ£o de Leiria x Porto",
