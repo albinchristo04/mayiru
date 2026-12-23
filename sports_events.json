@@ -1,48 +1,17 @@
 {
-  "last_updated": "2026-12-22T21:09:46.851254Z",
+  "last_updated": "2026-12-23T04:01:23.327190Z",
   "events": {
-    "MONDAY": [
+    "WEDNESDAY": [
       {
-        "time": "00:00",
-        "event": "NBA: Philadelphia 76ers @ Charlotte Hornets",
+        "time": "10:00",
+        "event": "BandÄ±rmaspor x GenÃ§lerbirliÄi",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
+          "https://sportsonliinne.click/channels/hd/hd11.php"
         ]
       },
       {
-        "time": "00:00",
-        "event": "NBA: New York Knicks @ Cleveland Cavaliers",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd2.php",
-          "https://sportsonliinne.click/channels/bra/br6.php"
-        ]
-      },
-      {
-        "time": "01:00",
-        "event": "NFL: Patriots @ Chiefs",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "03:00",
-        "event": "NBA: Indiana Pacers @ Los Angeles Lakers",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd10.php"
-        ]
-      },
-      {
-        "time": "03:30",
-        "event": "NBA: LA Clippers @ Denver Nuggets",
-        "streams": [
-          "https://sportsonliinne.click/channels/bra/br6.php"
-        ]
-      }
-    ],
-    "TUESDAY": [
-      {
-        "time": "11:30",
-        "event": "Konyaspor x ÃmranÄ±yespor",
+        "time": "12:00",
+        "event": "Sivasspor x Samsunspor",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd11.php"
         ]
@@ -55,35 +24,37 @@
         ]
       },
       {
-        "time": "13:15",
-        "event": "Cricket: 1st T20: India v Sri Lanka",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd2.php"
-        ]
-      },
-      {
-        "time": "13:30",
-        "event": "KasÄ±mpaÅa x Malatya YS",
+        "time": "14:00",
+        "event": "Fatih KaragÃ¼mrÃ¼k x Rizespor",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd11.php"
         ]
       },
       {
-        "time": "15:00",
-        "event": "Adana 1954 FK x Amed SK",
+        "time": "16:00",
+        "event": "Alanyaspor x 1461 Trabzon FK",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd11.php"
         ]
       },
       {
-        "time": "15:30",
-        "event": "Ä°stanbul BaÅakÅehir x Bursaspor",
+        "time": "16:00",
+        "event": "Al Nassr x Al-Ahli",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd11.php"
+          "https://sportsonliinne.click/channels/hd/hd5.php",
+          "https://sportsonliinne.click/channels/hd/hd6.php",
+          "https://sportsonliinne.click/channels/pt/sporttv1.php"
         ]
       },
       {
-        "time": "17:15",
+        "time": "16:00",
+        "event": "RSB Berkane x Widad TÃ©mara",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd9.php"
+        ]
+      },
+      {
+        "time": "16:30",
         "event": "Alpine Skiing: Alpine Skiing World Cup",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd2.php"
@@ -91,67 +62,49 @@
       },
       {
         "time": "17:30",
-        "event": "FenerbahÃ§e x 24 Erzincanspor",
+        "event": "Galatasaray x 1984 MuÅspor",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd10.php"
         ]
       },
       {
-        "time": "18:45",
-        "event": "Sporting Braga x Academico Viseu",
+        "time": "18:00",
+        "event": "Maghreb FÃ¨s x Moghreb TÃ©touan",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv2.php",
-          "https://sportsonliinne.click/channels/bra/br6.php"
+          "https://sportsonliinne.click/channels/hd/hd9.php"
         ]
       },
       {
-        "time": "20:00",
-        "event": "Internazionale x Lazio",
+        "time": "18:00",
+        "event": "Olympiakos Piraeus x AEK Athens",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd5.php",
-          "https://sportsonliinne.click/channels/hd/hd7.php",
+          "https://sportsonliinne.click/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Portimonense x Lourosa",
+        "streams": [
+          "https://sportsonliinne.click/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "19:00",
+        "event": "Basketball: Eurocup - Venezia x Roma",
+        "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv3.php"
         ]
       },
       {
-        "time": "20:45",
-        "event": "Sporting CP x Estoril",
+        "time": "20:00",
+        "event": "FAR Rabat x Amal Tiznit",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php",
-          "https://sportsonliinne.click/channels/bra/br2.php"
+          "https://sportsonliinne.click/channels/hd/hd9.php"
         ]
       },
       {
-        "time": "21:01",
-        "event": "Hockey: Braga x Porto",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/eleven2.php"
-        ]
-      },
-      {
-        "time": "21:45",
-        "event": "Cricket: 3rd ODI: NZ v Bangladesh",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd2.php"
-        ]
-      },
-      {
-        "time": "00:00",
-        "event": "NBA: Oklahoma City Thnder @ Detroit Pistons",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "01:00",
-        "event": "NBA: Detroit Pistons @ Oklahoma City Thunder",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
-        ]
-      },
-      {
-        "time": "03:30",
-        "event": "NBA: Dallas Mavericks @ Golden State Warriors",
+        "time": "20:15",
+        "event": "Tondela x Benfica B",
         "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv1.php"
         ]
