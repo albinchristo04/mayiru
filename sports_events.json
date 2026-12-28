@@ -1,116 +1,228 @@
 {
-  "last_updated": "2026-12-27T20:15:51.859719Z",
+  "last_updated": "2026-12-28T03:55:15.486970Z",
   "events": {
-    "SUNDAY": [
+    "MONDAY": [
       {
-        "time": "04:15",
-        "event": "Melbourne City x Sydney FC",
+        "time": "07:30",
+        "event": "Cricket: 2nd Test Day3: South Africa v England",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd10.php"
-        ]
-      },
-      {
-        "time": "07:00",
-        "event": "Melbourne City W x Auckland W",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd10.php"
+          "https://sportsonliinne.click/channels/hd/hd1.php"
         ]
       },
       {
         "time": "08:00",
         "event": "Sydney FC x Macarthur",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd9.php"
+          "https://sportsonliinne.click/channels/hd/hd2.php"
         ]
       },
       {
-        "time": "11:00",
-        "event": "Chaves x Torreense",
+        "time": "15:00",
+        "event": "Al Mokawloon x Abu Qair Semad",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
+          "https://sportsonliinne.click/channels/hd/hd11.php"
         ]
       },
       {
-        "time": "12:00",
-        "event": "Hearts x Hibernian",
+        "time": "18:00",
+        "event": "MarÃ­timo x Sporting Braga",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php",
+          "https://sportsonliinne.click/channels/hd/hd5.php",
+          "https://sportsonliinne.click/channels/pt/sporttv2.php",
+          "https://sportsonliinne.click/channels/bra/br2.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Al Ahly x Al Ittihad",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd11.php"
+        ]
+      },
+      {
+        "time": "18:45",
+        "event": "Gil Vicente x Arouca",
+        "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv3.php"
         ]
       },
       {
-        "time": "14:00",
-        "event": "Coventry City x Chelsea",
+        "time": "19:00",
+        "event": "NHL: Vegas Golden Knight @ Minnesota Timberwolves",
+        "streams": [
+          "https://sportsonliinne.click/channels/pt/sporttv4.php"
+        ]
+      },
+      {
+        "time": "19:00",
+        "event": "Darts: World Darts Championship",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd1.php"
+        ]
+      },
+      {
+        "time": "20:45",
+        "event": "Porto x Nacional",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd5.php",
+          "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "https://sportsonliinne.click/channels/bra/br2.php"
+        ]
+      },
+      {
+        "time": "01:00",
+        "event": "NBA: Cleveland Cavaliers @ Boston Celtics",
+        "streams": [
+          "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "https://sportsonliinne.click/channels/bra/br6.php"
+        ]
+      },
+      {
+        "time": "01:20",
+        "event": "NFL: Detroit Lions @ New York Giants",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd1.php",
-          "https://sportsonliinne.click/channels/pt/eleven1.php"
+          "https://sportsonliinne.click/channels/bra/br3.php"
         ]
       },
       {
-        "time": "14:00",
-        "event": "AVS x Porto B",
+        "time": "03:30",
+        "event": "NBA: Minnesota Timberwolves @ Denver Nuggets",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv2.php"
+          "https://sportsonliinne.click/channels/hd/hd1.php",
+          "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "https://sportsonliinne.click/channels/bra/br6.php"
         ]
       },
       {
-        "time": "15:30",
-        "event": "Santa Clara x Estrela",
+        "time": "04:20",
+        "event": "NFL: Jacksonville Jaguars @ Pittsburgh Steelers",
+        "streams": [
+          "https://sportsonliinne.click/channels/bra/br3.php"
+        ]
+      }
+    ],
+    "TUESDAY": [
+      {
+        "time": "08:45",
+        "event": "Melbourne Victory x Wellington Phoenix",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd2.php"
+        ]
+      },
+      {
+        "time": "15:00",
+        "event": "Wadi Degla x Asyut Petrol",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd11.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Wrexham x Blackburn Rovers",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd1.php",
+          "https://sportsonliinne.click/channels/hd/hd9.php",
+          "https://sportsonliinne.click/channels/pt/sporttv2.php",
+          "https://sportsonliinne.click/channels/bra/br2.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Future x Al Masry",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd11.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Penafiel x Amarante",
+        "streams": [
+          "https://sportsonliinne.click/channels/pt/sporttv4.php"
+        ]
+      },
+      {
+        "time": "18:00",
+        "event": "Basketball: FenerbahÃ§e x Panathinaikos",
+        "streams": [
+          "https://sportsonliinne.click/channels/pt/sporttv3.php"
+        ]
+      },
+      {
+        "time": "18:45",
+        "event": "Casa Pia x FamalicÃ£o",
         "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv1.php"
         ]
       },
       {
-        "time": "16:00",
-        "event": "Al Nassr x Al Wasl",
+        "time": "19:30",
+        "event": "Tottenham Hotspur x Brighton & Hove Albion",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd11.php",
-          "https://sportsonliinne.click/channels/bra/br6.php"
+          "https://sportsonliinne.click/channels/hd/hd1.php",
+          "https://sportsonliinne.click/channels/pt/eleven2.php"
         ]
       },
       {
-        "time": "16:30",
-        "event": "Manchester United x Nottingham Forest",
+        "time": "19:30",
+        "event": "Hull City x Leeds United",
         "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php",
+          "https://sportsonliinne.click/channels/hd/hd2.php",
+          "https://sportsonliinne.click/channels/pt/eleven3.php"
+        ]
+      },
+      {
+        "time": "20:00",
+        "event": "Birmingham City x Cardiff City",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd8.php"
+        ]
+      },
+      {
+        "time": "20:15",
+        "event": "Everton x Manchester City",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd10.php",
           "https://sportsonliinne.click/channels/pt/eleven1.php",
           "https://sportsonliinne.click/channels/bra/br2.php"
         ]
       },
       {
-        "time": "19:00",
-        "event": "Crystal Palace x Arsenal",
+        "time": "20:15",
+        "event": "Southampton x West Ham United",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd9.php",
+          "https://sportsonliinne.click/channels/pt/sporttv2.php"
+        ]
+      },
+      {
+        "time": "20:45",
+        "event": "Benfica x Sporting CP",
+        "streams": [
+          "https://sportsonliinne.click/channels/hd/hd5.php",
+          "https://sportsonliinne.click/channels/pt/btv.php"
+        ]
+      },
+      {
+        "time": "01:00",
+        "event": "NBA: Miami Heat @ Dallas Mavericks",
         "streams": [
           "https://sportsonliinne.click/channels/hd/hd1.php",
-          "https://sportsonliinne.click/channels/pt/eleven1.php"
-        ]
-      },
-      {
-        "time": "20:00",
-        "event": "Rugby: Stade Toulousain x RC Toulon",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv3.php"
-        ]
-      },
-      {
-        "time": "20:30",
-        "event": "Farense x Portimonense",
-        "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv1.php"
         ]
       },
       {
-        "time": "20:30",
-        "event": "NBA: Oklahoma City Thunder @ Houston Rockets",
+        "time": "03:00",
+        "event": "NBA: Philadelphia 76ers @ Sacramento Kings",
         "streams": [
           "https://sportsonliinne.click/channels/pt/sporttv2.php"
         ]
       },
       {
-        "time": "00:00",
-        "event": "NBA: Portland Trail Blazers @ Detroit Pistons",
+        "time": "03:30",
+        "event": "NBA: Houston Rockets @ LA Lakers",
         "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv1.php"
+          "https://sportsonliinne.click/channels/hd/hd1.php"
         ]
       }
     ]
