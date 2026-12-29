@@ -1,74 +1,7 @@
 {
-  "last_updated": "2026-12-28T18:19:42.048779Z",
+  "last_updated": "2026-12-29T05:17:54.353997Z",
   "events": {
     "MONDAY": [
-      {
-        "time": "07:30",
-        "event": "Cricket: 2nd Test Day3: South Africa v England",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "08:00",
-        "event": "Sydney FC x Macarthur",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd2.php"
-        ]
-      },
-      {
-        "time": "15:00",
-        "event": "Al Mokawloon x Abu Qair Semad",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd11.php"
-        ]
-      },
-      {
-        "time": "18:00",
-        "event": "MarÃ­timo x Sporting Braga",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd5.php",
-          "https://sportsonliinne.click/channels/pt/sporttv2.php",
-          "https://sportsonliinne.click/channels/bra/br2.php"
-        ]
-      },
-      {
-        "time": "18:00",
-        "event": "Al Ahly x Al Ittihad",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd11.php"
-        ]
-      },
-      {
-        "time": "18:45",
-        "event": "Gil Vicente x Arouca",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv3.php"
-        ]
-      },
-      {
-        "time": "19:00",
-        "event": "NHL: Vegas Golden Knight @ Minnesota Timberwolves",
-        "streams": [
-          "https://sportsonliinne.click/channels/pt/sporttv4.php"
-        ]
-      },
-      {
-        "time": "19:00",
-        "event": "Darts: World Darts Championship",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd1.php"
-        ]
-      },
-      {
-        "time": "20:45",
-        "event": "Porto x Nacional",
-        "streams": [
-          "https://sportsonliinne.click/channels/hd/hd5.php",
-          "https://sportsonliinne.click/channels/pt/sporttv1.php",
-          "https://sportsonliinne.click/channels/bra/br2.php"
-        ]
-      },
       {
         "time": "01:00",
         "event": "NBA: Cleveland Cavaliers @ Boston Celtics",
